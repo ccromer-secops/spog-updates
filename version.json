@@ -1,5 +1,5 @@
 {
-  "version": "0.2.3",
+  "version": "0.2.4",
   "url": "https://github.com/ccromer-secops/SPOG/releases/latest",
-  "notes": "Replaces Proofpoint TAP with Astrix in the built-in app list, and adds a Reset to defaults button to Manage Apps."
+  "notes": "Right-clicking inside a panel now opens a menu with cut, copy, paste and select all, plus copy link address and open link in browser over a link, and copy image over an image."
 }
